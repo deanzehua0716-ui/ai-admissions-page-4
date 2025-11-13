@@ -1,0 +1,71 @@
+html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI智能选校评估 - 定制您的留学方案</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI智能选校评估</h1>
+            <p>填写信息，60秒获取您的专属留学方案</p>
+        </header>
+
+        <form id="assessmentForm">
+            <div class="form-group">
+                <label for="name">您的姓名 *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contact">联系方式 *</label>
+                <input type="text" id="contact" name="contact" placeholder="电话或微信" required>
+            </div>
+
+            <div class="form-group">
+                <label for="gpa">平均成绩/GPA *</label>
+                <input type="text" id="gpa" name="gpa" placeholder="例如: 3.5/4.0 或 88/100" required>
+            </div>
+
+            <div class="form-group">
+                <label for="country">目标留学国家 *</label>
+                <select id="country" name="country" required>
+                    <option value="">请选择</option>
+                    <option value="美国">美国</option>
+                    <option value="英国">英国</option>
+                    <option value="加拿大">加拿大</option>
+                    <option value="澳大利亚">澳大利亚</option>
+                    <option value="新加坡">新加坡</option>
+                    <option value="香港">香港</option>
+                    <option value="其他">其他</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="major">感兴趣的专业 *</label>
+                <input type="text" id="major" name="major" placeholder="例如: 计算机科学、金融、心理学" required>
+            </div>
+
+            <button type="submit" id="submitBtn" class="submit-btn">
+                <span>获取我的AI选校报告</span>
+                <div class="loading-spinner" style="display: none;"></div>
+            </button>
+        </form>
+
+        <div id="result" class="result-container" style="display: none;">
+            <h3>您的AI选校分析报告</h3>
+            <div id="reportContent" class="report-content"></div>
+            <p class="success-note">✓ 我们的资深顾问已收到您的评估请求，将在24小时内与您联系，提供免费深度解读。</p>
+        </div>
+
+        <footer>
+            <p>© 2024 专业留学咨询 · 已成功帮助数百名学生实现留学梦想</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
